@@ -1,10 +1,21 @@
 # 香橙派无线开发手册
 
-用 Windows 电脑和一部手机，连接没有显示器的 Orange Pi 5 Pro。电脑和板子连同一个手机热点。配好以后，查地址、开终端、写代码和看桌面都可以自己做，不需要 AI、路由器或公网 IPv6。
+用 Windows 或 Ubuntu 电脑连接无屏 Orange Pi 5 Pro，查询 IP、登录 SSH、用 VS Code 写代码，或通过 VNC 查看板端桌面。板端示例使用厂商 Ubuntu 22.04 XFCE 镜像。
 
-适用环境为 Orange Pi 5 Pro、厂商 Ubuntu 22.04 XFCE、Windows 版 OpenSSH 和 VS Code。其他板子可参考原理，用户名、网卡名和桌面会话可能不同。
+| 电脑系统 | 连接方式 | 操作入口 |
+| --- | --- | --- |
+| Ubuntu | 电脑开热点，或和板子共用手机热点 | [Linux 双击工具和配置说明](linux/README.md) |
+| Windows | 电脑和板子共用手机热点 | [Windows 双击工具](windows)，配置步骤见下文 |
 
-## 已经配好？每天只做三件事
+首次给板子配网请看[无屏写卡说明](board/WIFI.md)。已经能登录的板子可直接[设置双热点优先级](linux/README.md#双热点配置)。
+
+## 开源致谢 · Thanks
+
+感谢 [@lakinduakash](https://github.com/lakinduakash) 和 [Linux WiFi Hotspot 的贡献者](https://github.com/lakinduakash/linux-wifi-hotspot/graphs/contributors) 持续维护 Linux 热点工具，也感谢 [@oblique](https://github.com/oblique) 开发了最初的 [create_ap](https://github.com/oblique/create_ap)。
+
+本仓库的 [Linux 热点脚本](linux/hotspot.sh) 调用 [Linux WiFi Hotspot](https://github.com/lakinduakash/linux-wifi-hotspot) 维护的 `create_ap` 创建和关闭热点。本仓库提供双击入口、启动时的信道选择、租约查询和香橙派连接流程。上游工具单独下载，详见[依赖版本与许可](linux/README.md#热点工具来源与致谢)。
+
+## Windows 快速开始
 
 1. 开手机热点，让电脑连上。给板子通电，等手机里出现电脑和 orangepi5pro。
 2. 打开解压后的 [windows 文件夹](windows)，按需双击下表中的一个文件。**不用按顺序运行。**
