@@ -9,3 +9,5 @@ passwd
 .ssh/
 .env*
 *.log
+
+/linux/linux-wifi-hotspot/

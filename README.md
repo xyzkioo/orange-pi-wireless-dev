@@ -1,5 +1,9 @@
 # 香橙派无线开发手册
 
+**Linux 电脑请看 [Ubuntu 操作手册](linux/README.md)**，支持电脑开热点、共用手机热点、双 Wi-Fi 优先级、SSH、VS Code 和 VNC。
+
+## Windows 电脑
+
 用 Windows 电脑和一部手机，连接没有显示器的 Orange Pi 5 Pro。电脑和板子连同一个手机热点。配好以后，查地址、开终端、写代码和看桌面都可以自己做，不需要 AI、路由器或公网 IPv6。
 
 适用环境为 Orange Pi 5 Pro、厂商 Ubuntu 22.04 XFCE、Windows 版 OpenSSH 和 VS Code。其他板子可参考原理，用户名、网卡名和桌面会话可能不同。
