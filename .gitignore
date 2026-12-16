@@ -11,3 +11,5 @@ passwd
 *.log
 
 /linux/linux-wifi-hotspot/
+/linux/.local-hotspot
+/linux/.viewer/
