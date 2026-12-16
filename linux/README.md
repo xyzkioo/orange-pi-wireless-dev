@@ -30,6 +30,14 @@ Ubuntu x86-64 下，在当前文件夹双击**没有 .sh 后缀**的文件。首
 | `bash 03-VSCode.sh` | 打开板端 /home/orangepi |
 | `bash 04-VNC.sh` | 启动 SSH 隧道和板端桌面共享 |
 
+## 热点工具来源与致谢
+
+感谢 [@lakinduakash](https://github.com/lakinduakash) 和 [Linux WiFi Hotspot](https://github.com/lakinduakash/linux-wifi-hotspot) 的所有贡献者，以及最初开发 [create_ap](https://github.com/oblique/create_ap) 的 [@oblique](https://github.com/oblique)。他们的工作让我们能在支持并发的无线网卡上，一边连接 Wi-Fi，一边为香橙派提供局域网。
+
+本仓库的 [hotspot.sh](hotspot.sh) 选择信道并传入参数。创建虚拟接口、调用 hostapd 与 dnsmasq、停止热点和清理接口由上游 [create_ap 源码](https://github.com/lakinduakash/linux-wifi-hotspot/blob/ad674da91d971448cce577e578de8a74047738b1/src/scripts/create_ap) 实现。下文固定使用提交 `ad674da`，上游代码及许可见该版本的 [LICENSE](https://github.com/lakinduakash/linux-wifi-hotspot/blob/ad674da91d971448cce577e578de8a74047738b1/LICENSE)。
+
+仅在电脑上开热点时需要这项依赖。使用手机热点时，直接跳到[首次 SSH 登录](#首次-ssh-登录)。
+
 ## 选择一种联网方式
 
 **共用手机热点。** 手机开 2.4 GHz WPA2 个人热点，允许设备互访。电脑和板子加入同一热点。在手机已连接设备中找 orangepi5pro。电脑端也可试 `getent ahostsv4 orangepi5pro.local` 或 `ip neigh`，后者只列出已发现的邻居。使用手机数据可能产生流量费用。

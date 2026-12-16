@@ -1,4 +1,5 @@
 #!/bin/bash
+# Calls create_ap by oblique, maintained at https://github.com/lakinduakash/linux-wifi-hotspot
 set -euo pipefail
 cd -- "$(dirname -- "$(realpath -- "${BASH_SOURCE[0]}")")"
 ap=./linux-wifi-hotspot/src/scripts/create_ap
