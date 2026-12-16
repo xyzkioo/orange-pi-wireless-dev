@@ -7,7 +7,7 @@
 | Ubuntu | 电脑开热点，或和板子共用手机热点 | [Linux 双击工具和配置说明](linux/README.md) |
 | Windows | 电脑和板子共用手机热点 | [Windows 双击工具](windows)，配置步骤见下文 |
 
-首次给板子配网请看[无屏写卡说明](board/WIFI.md)。已经能登录的板子可直接[设置双热点优先级](linux/README.md#双热点配置)。
+\n\n要让 Codex 或其他 AI 在任务中操作板子，请先看仓库根目录的 [AGENTS.md](AGENTS.md)。它说明 AI 如何使用 Windows 上已有的 `ssh opi` 配置、连接前如何核对设备，以及哪些操作需要先征求确认。\n\n首次给板子配网请看[无屏写卡说明](board/WIFI.md)。已经能登录的板子可直接[设置双热点优先级](linux/README.md#双热点配置)。
 
 ## 开源致谢 · Thanks
 
