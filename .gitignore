@@ -1,0 +1,11 @@
+passwd
+*.pem
+*.key
+*.pub
+*.nmconnection
+*.img
+*.7z
+*.zip
+.ssh/
+.env*
+*.log
